@@ -1,6 +1,6 @@
 # Waldmark
 
-Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 11).
+Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 19).
 
 **Spielen:** https://inselordner-droid.github.io/waldmark/
 
