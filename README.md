@@ -1,10 +1,10 @@
 # Waldmark
 
-Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 19).
+Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 28).
 
 **Spielen:** https://inselordner-droid.github.io/waldmark/
 
-Das Spiel lädt beim ersten Mal rund 16 MB, danach startet es aus dem Zwischenspeicher. Am besten läuft es in Chrome, Edge oder Firefox am Computer, auch auf dem Tablet. Der Ton startet nach dem ersten Klick. Spielstände bleiben im eigenen Browser gespeichert.
+Das Spiel lädt beim ersten Mal rund 45 MB, danach startet es aus dem Zwischenspeicher. Am besten läuft es in Chrome, Edge oder Firefox am Computer, auch auf dem Tablet. Der Ton startet nach dem ersten Klick. Spielstände bleiben im eigenen Browser gespeichert.
 
 | Eingabe | Wirkung |
 |---|---|
@@ -14,6 +14,8 @@ Das Spiel lädt beim ersten Mal rund 16 MB, danach startet es aus dem Zwischensp
 | R | Weg bauen |
 | Leertaste | Pause |
 | M | Ton aus |
+| B | Bauleiste ein- und ausklappen |
+| N | Minikarte ein- und ausblenden |
 | Escape | Menü |
 
-Idee und Leitung: Karo. Programm, Modelle und Animation: Claude. Erstellt mit der Godot Engine (MIT-Lizenz). Weitere Nachweise zu Schrift, Musik und Geräuschen stehen im Spiel unter „Mitwirkende“.
+Idee und Leitung: Karo. Programm und Animation: Claude. Erstellt mit der Godot Engine (MIT-Lizenz). Modelle anderer Autoren (CC BY 4.0 und CC0) mit Adressen: [QUELLEN.md](QUELLEN.md). Weitere Nachweise zu Schrift, Musik und Geräuschen stehen im Spiel unter „Mitwirkende“.
