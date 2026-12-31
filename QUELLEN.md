@@ -97,3 +97,6 @@ Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor gena
 ## Oberfläche (Version 30)
 Rahmen, Holz, Pergament, Wappen und Zeichen: selbst erzeugt mit `werkzeuge/oberflaeche_relief.py`. Bilder von Gebäuden, Waren und Leuten: aus den oben genannten Modellen gerendert (`tests/symbole.gd`).
 Schrift: PT Serif, ParaType Ltd., ParaType Free Font License (`assets/serif-LIZENZ.txt`).
+
+## Störche (Version 31)
+Störche und Nester: eigene Modelle aus dem Dorfbaumeister (`src/stoerche26.js`).

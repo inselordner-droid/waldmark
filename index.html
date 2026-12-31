@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
-	<head><script>window.WM_SCHOEN={teile:['schoen-b88763bd-1.bin','schoen-b88763bd-2.bin','schoen-b88763bd-3.bin'],groesse:107022368}</script>
+	<head><script>window.WM_SCHOEN={teile:['schoen-5b2d19b6-1.bin','schoen-5b2d19b6-2.bin','schoen-5b2d19b6-3.bin'],groesse:107016608}</script>
 <meta property="og:title" content="Waldmark"><meta property="og:description" content="Siedeln, handeln, Inseln entdecken"><meta property="og:image" content="https://inselordner-droid.github.io/waldmark/startbild.jpg"><meta name="apple-mobile-web-app-capable" content="yes">
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
@@ -121,10 +121,10 @@ body {
 		</div>
 
 		<script>
-(()=>{const of=window.fetch.bind(window),K='waldmark',keep=['spiel-2f42bda3.bin','daten-a2b7c60b.bin'];
+(()=>{const of=window.fetch.bind(window),K='waldmark',keep=['spiel-2f42bda3.bin','daten-3dfdca49.bin'];
 const get=async f=>{let c=null;try{c=await caches.open(K);for(const r of await c.keys())if(!keep.some(k=>r.url.endsWith(k)))await c.delete(r);const m=await c.match(f);if(m)return m}catch(e){}
 const r=await of(f);if(!r.ok)throw new Error('Datei fehlt: '+f);if(c)c.put(f,r.clone()).catch(()=>{});return r};
-const total=76171550;let got=0;const say=()=>{const p=document.getElementById('status-progress');if(p){p.style.display='block';p.max=total;p.value=got}};
+const total=76652324;let got=0;const say=()=>{const p=document.getElementById('status-progress');if(p){p.style.display='block';p.max=total;p.value=got}};
 const P={};const load=f=>P[f]=P[f]||(async()=>{const r=await get(f);const rd=r.body.getReader(),ch=[];for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);got+=value.length;say()}
 const buf=new Blob(ch);return new Response(buf.stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()})();
 keep.forEach(load);
@@ -1062,7 +1062,7 @@ if (typeof window !== 'undefined') {
 }
 </script>
 		<script>
-const GODOT_CONFIG = {"args":["--audio-driver","Dummy"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":69618932,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":["--audio-driver","Dummy"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":70119696,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
