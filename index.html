@@ -121,10 +121,10 @@ body {
 		</div>
 
 		<script>
-(()=>{const of=window.fetch.bind(window),K='waldmark',keep=['spiel-2f42bda3.bin','daten-4c9b232a.bin'];
+(()=>{const of=window.fetch.bind(window),K='waldmark',keep=['spiel-2f42bda3.bin','daten-a2b7c60b.bin'];
 const get=async f=>{let c=null;try{c=await caches.open(K);for(const r of await c.keys())if(!keep.some(k=>r.url.endsWith(k)))await c.delete(r);const m=await c.match(f);if(m)return m}catch(e){}
 const r=await of(f);if(!r.ok)throw new Error('Datei fehlt: '+f);if(c)c.put(f,r.clone()).catch(()=>{});return r};
-const total=70757787;let got=0;const say=()=>{const p=document.getElementById('status-progress');if(p){p.style.display='block';p.max=total;p.value=got}};
+const total=76171550;let got=0;const say=()=>{const p=document.getElementById('status-progress');if(p){p.style.display='block';p.max=total;p.value=got}};
 const P={};const load=f=>P[f]=P[f]||(async()=>{const r=await get(f);const rd=r.body.getReader(),ch=[];for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);got+=value.length;say()}
 const buf=new Blob(ch);return new Response(buf.stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()})();
 keep.forEach(load);
@@ -1062,7 +1062,7 @@ if (typeof window !== 'undefined') {
 }
 </script>
 		<script>
-const GODOT_CONFIG = {"args":["--audio-driver","Dummy"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":64160564,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":["--audio-driver","Dummy"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":69618932,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 

@@ -1,4 +1,4 @@
-# Quellen der Grafik (Version 29)
+# Quellen der Grafik (Version 30)
 
 Die Grafik stammt aus der App „Dorfbaumeister“ (Version 19). Übernommen und für Godot umgerechnet mit `werkzeuge/`; vereinfacht, nur für die Grafikstufe „Super schön“ in voller Feinheit. Gebäude, Mauern, Schiffe, Wagen, Zäune, Wasser und Wasserfälle sind eigens gebaut. Fehlende Tiere (z. B. Kamel, Elefant, Löwe) sind für Waldmark aus einfachen Formen ergänzt.
 
@@ -93,3 +93,7 @@ Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor gena
 | sand, T_RoundTiles (Körnung) | Poly Haven | https://polyhaven.com/a/sand_01 |
 | rinde | Poly Haven | https://polyhaven.com/a/bark_brown_02 |
 | schnee | ambientCG Snow006 | https://ambientcg.com/a/Snow006 |
+
+## Oberfläche (Version 30)
+Rahmen, Holz, Pergament, Wappen und Zeichen: selbst erzeugt mit `werkzeuge/oberflaeche_relief.py`. Bilder von Gebäuden, Waren und Leuten: aus den oben genannten Modellen gerendert (`tests/symbole.gd`).
+Schrift: PT Serif, ParaType Ltd., ParaType Free Font License (`assets/serif-LIZENZ.txt`).
