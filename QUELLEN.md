@@ -1,8 +1,8 @@
-# Quellen der Grafik (Version 25)
+# Quellen der Grafik (Version 29)
 
-Die Grafik stammt aus der App „Dorfbaumeister“ (Version 19). Übernommen, vereinfacht und für Godot umgerechnet mit `werkzeuge/`. Gebäude, Mauern, Schiffe, Wagen, Zäune, Wasser und Wasserfälle sind eigens gebaut. Fehlende Tiere (z. B. Kamel, Elefant, Löwe) sind für Waldmark aus einfachen Formen ergänzt.
+Die Grafik stammt aus der App „Dorfbaumeister“ (Version 19). Übernommen und für Godot umgerechnet mit `werkzeuge/`; vereinfacht, nur für die Grafikstufe „Super schön“ in voller Feinheit. Gebäude, Mauern, Schiffe, Wagen, Zäune, Wasser und Wasserfälle sind eigens gebaut. Fehlende Tiere (z. B. Kamel, Elefant, Löwe) sind für Waldmark aus einfachen Formen ergänzt.
 
-Die älteren Figuren (`medieval-*.glb`), deren Autor nicht belegt ist, sind in Waldmark **nicht** enthalten: `werkzeuge/dorf/figuren.mjs` übernimmt nur die Teile „Ausstattung“ und „Kopf_fern“, Waffen und Geräte (geprüft am 31.12.2026).
+Die älteren Figuren (`medieval-*.glb`), deren Autor nicht belegt ist, sind in Waldmark **nicht** enthalten: `werkzeuge/dorf/figuren.mjs` übernimmt nur die Teile „Ausstattung“, „Kopf“, „Haar“ und „Kopf_fern“ (Köpfe und Haare siehe unten), Waffen und Geräte (geprüft am 31.12.2026).
 
 Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor genannt werden; alle diese Modelle wurden verändert. Die Namen stehen auch im Spiel unter „Mitwirkende“.
 
@@ -26,6 +26,8 @@ Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor gena
 | N13_Tanne_jung | LOLIPOP | CC BY 4.0 | https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7 |
 | N13_Totholz_1 | Poly Haven | CC0 | https://polyhaven.com/a/dead_tree_trunk_02 |
 | R13_Brunnen | A9908244 | CC BY 4.0 | https://sketchfab.com/3d-models/well-a5a3e7332bfe4825ae85dc6563c889b2 |
+| R13_Holzkarren | Mehdi Shahsavan | CC BY 4.0 | https://sketchfab.com/3d-models/cart-wooden-18-mb-fdd4d35e16f047da8e5331ba7d38c015 |
+| R13_Zielscheibe | CaptainHC | CC BY 4.0 | https://sketchfab.com/3d-models/medieval-archery-target-723158d09acf45098a54165ebc24e9f2 |
 | R13_Jutesack | Clockwork Creations | CC BY 4.0 | https://sketchfab.com/3d-models/burlap-sack-e3b01fcc08e745758e65b1a997d52bf2 |
 | R13_Pflug | Andy Woodhead | CC BY 4.0 | https://sketchfab.com/3d-models/medieval-plough-cd6921ec6eae484b93a31919d7fb106d |
 | R13_Wegweiser | The Fool's Foundry | CC0 | unbekannt (LICENSE-CC0.txt im Archiv) |
