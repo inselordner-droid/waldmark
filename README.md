@@ -1,6 +1,6 @@
 # Waldmark
 
-Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 31).
+Siedeln, handeln, Inseln entdecken: ein Aufbau- und Strategiespiel für den Browser (Version 32).
 
 **Spielen:** https://inselordner-droid.github.io/waldmark/
 
@@ -10,8 +10,8 @@ Das Spiel lädt beim ersten Mal rund 77 MB, danach startet es aus dem Zwischensp
 |---|---|
 | Ziehen, Pfeiltasten oder WASD | Karte bewegen |
 | Mausrad | Zoomen |
-| Q / E | Kamera drehen, beim Bauen das Gebäude |
-| R | Weg bauen |
+| Q / E | Kamera drehen, beim Bauen das Gebäude stufenlos drehen |
+| R | Weg bauen (Spielart „Feste Wege“; bei „Freie Träger“ entstehen Wege von selbst) |
 | Leertaste | Pause |
 | M | Ton aus |
 | B | Bauleiste ein- und ausklappen |
