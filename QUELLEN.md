@@ -1,8 +1,6 @@
-# Quellen der Grafik (Version 30)
+# Quellen der Grafik (Version 33)
 
 Die Grafik stammt aus der App „Dorfbaumeister“ (Version 19). Übernommen und für Godot umgerechnet mit `werkzeuge/`; vereinfacht, nur für die Grafikstufe „Super schön“ in voller Feinheit. Gebäude, Mauern, Schiffe, Wagen, Zäune, Wasser und Wasserfälle sind eigens gebaut. Fehlende Tiere (z. B. Kamel, Elefant, Löwe) sind für Waldmark aus einfachen Formen ergänzt.
-
-Die älteren Figuren (`medieval-*.glb`), deren Autor nicht belegt ist, sind in Waldmark **nicht** enthalten: `werkzeuge/dorf/figuren.mjs` übernimmt nur die Teile „Ausstattung“, „Kopf“, „Haar“ und „Kopf_fern“ (Köpfe und Haare siehe unten), Waffen und Geräte (geprüft am 31.12.2026).
 
 Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor genannt werden; alle diese Modelle wurden verändert. Die Namen stehen auch im Spiel unter „Mitwirkende“.
 
@@ -55,23 +53,45 @@ Bei CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) muss der Autor gena
 | Wolf (bis Dorfbaumeister 23) | iRahulRajput | CC BY 4.0 | https://sketchfab.com/3d-models/none-23ee3311df9746b09e84ea6869f05499 |
 | Wolf (ab Dorfbaumeister 24) | AnimalAnimator | CC BY 4.0 | https://sketchfab.com/3d-models/747ff8f2e4ca4a4c8df2ae315db97c7b |
 
-## Köpfe, Haare und Bärte
-| Teil | Autor | Lizenz | Adresse |
-|---|---|---|---|
-| Kopfform, Gesicht, Haut, Haare kurz, zurückgekämmt, lang, Zopf | MakeHuman-Gemeinschaft | CC0 1.0 | https://github.com/makehumancommunity/makehuman |
-| Haare halblang | Elvaerwyn | CC BY (ohne Versionsangabe) | makehumancommunity.org/node/1860 |
-| Bärte | Elvaerwyn | CC BY (ohne Versionsangabe) | makehumancommunity.org/node/2611 |
-| Pagenkopf, Haarkranz, Haaransatz, Brauen | eigene Arbeit | | |
+## Menschen (ab Version 33)
+Alle Menschen stammen aus dem Menschen-Editor (203 Personen aus dem Dorfbaumeister, dazu 27 eigens zusammengestellte für Han, Malinke und Osmanen). Sie wurden vereinfacht und auf gemeinsame Skelette umgerechnet (`werkzeuge/leute/`). Die Liste ist die des Editors; nicht jedes Teil kommt bei einer Figur im Spiel vor.
 
-## Kleidung der Figuren
-| Modell | Autor | Lizenz | Adresse |
-|---|---|---|---|
-| Bar patrons outfits | A9908244 | CC BY 4.0 | https://sketchfab.com/3d-models/bar-patrons-outfits-5d4a19b0fbcb431fa39dc4e2a5f29e1c |
-| Viking Outfit | A9908244 | CC BY 4.0 | https://sketchfab.com/3d-models/viking-outfit-fc334ab5dd78429e87a2ffa3f7b22d50 |
-| Viking Man Outfit | A9908244 | CC BY 4.0 | https://sketchfab.com/3d-models/viking-man-outfit-ac282bd62b1445a78eabc0ead8cc7b63 |
-| Medieval Dress | A9908244 | CC BY 4.0 | https://sketchfab.com/3d-models/medieval-dress-7e3f7c7c5f7c4f66bc917cdb7c4d892e |
-| Draven Knight | Blue Spirit | CC BY 4.0 | https://sketchfab.com/3d-models/draven-knight-38878cc7450a41ac93d6557b2ca3779d |
-| Viking - rigged for animation | Andy Woodhead | CC BY 4.0 | https://sketchfab.com/3d-models/viking-rigged-for-animation-79321179bafb4d558f0cd6a4a014ba9a |
+| Teil | Quelle | Urheber | Lizenz | Namensnennung nötig |
+|---|---|---|---|---|
+| Kittel, Gugel, Hose, Stiefel (Stiefel auch bei der Frau) | [Medieval peasant outfit](https://sketchfab.com/3d-models/e7aa183b848646558ceb3a3f449e344b) | Red_Ilya | CC BY 4.0 | **ja** |
+| Bluse, Überkleid, Schürze (Stoffbilder neu erzeugt) | [Bar patrons outfits](https://sketchfab.com/3d-models/5d4a19b0fbcb431fa39dc4e2a5f29e1c) | A9908244 | CC BY 4.0 | **ja** |
+| Körper, Skelett, Augen, Haut Mann | MakeHuman / MPFB, Paket „system“ | Data Collection AB und MakeHuman-Team | CC0 | nein |
+| Haut Frau | MakeHuman-Paket „skins01“, `toigo_light_skin_female_freckles` | toigo | CC0 laut Paketangabe | nein |
+| Haut der alten Personen | MakeHuman / MPFB, Paket „system“ (`old_caucasian_male`, `old_caucasian_female`) | MakeHuman-Team | CC0 | nein |
+| Brauen, Wimpern | MakeHuman-Pakete „eyebrows01“, „eyelashes01“ | Mindfront | CC0 | nein |
+| Stehen, Gehen, Frisuren, Bart, Rockbewegung, Stoffbilder der Frau | selbst erzeugt (`werkstatt/`) | – | – | nein |
+| Tunika, Umhang, Schnitt für Kutte und Fell | [Viking Man Outfit](https://sketchfab.com/3d-models/ac282bd62b1445a78eabc0ead8cc7b63) | A9908244 | CC BY 4.0 | **ja** |
+| Wams | [Merchant's Clothing Free](https://sketchfab.com/3d-models/8179436ddc934b409efaa9abeb906e1a) | Red_Ilya | CC BY 4.0 | **ja** |
+| Weste | [Medieval clothing Free](https://sketchfab.com/3d-models/4df74f937a074e8daa9b512dc600422e) | Red_Ilya | CC BY 4.0 | **ja** |
+| Rüstung | [Knight's Armor Ensemble](https://sketchfab.com/3d-models/8bac2b9204f44959a01b64b3e3463722) | DreamPolys | CC BY 4.0 | **ja** |
+| Topfhelm | [Crusader Great Helmet](https://sketchfab.com/3d-models/e775375cbac64592ac8b98e806eb35d0) | m.altay | CC BY 4.0 | **ja** |
+| Schleier | Medieval Dress, [Modell 1](https://sketchfab.com/3d-models/7e3f7c7c5f7c4f66bc917cdb7c4d892e) oder [Modell 2](https://sketchfab.com/3d-models/f6b5cf078d044b6cb9764445ecc0cdf0) (welches der beiden, ist unklar; Urheber und Lizenz sind gleich) | A9908244 | CC BY 4.0 | **ja** |
+| Magd (Bluse, Mieder) | Bar patrons outfits, siehe oben | A9908244 | CC BY 4.0 | **ja** |
+| Hautstruktur (Linien, Poren) | Pixabay: `hautlinien_4927454.jpg` von Mustafa_Fahd, `hautporen_418266.jpg` von kropekk_pl | siehe links | Pixabay-Inhaltslizenz | nein, erwünscht |
+| 22 Bewegungen: Lachen, Achselzucken, Klatschen, Tanzen, Festtanz, Schmieden, Schwertkampf, Schwertschwung, Drohen, Boxen, Freudensprung, Umschauen, Unterhalten, Umfallen, Gnade, Plaudern, Bauchweh, Singen, Kochen, Himmel, Balancieren, Angeln | [Rokoko, 263 Motion Capture Assets](https://www.rokoko.com/resources/download-263-rokoko-motion-capture-assets) | Rokoko | keine Lizenzdatei im Ordner; laut Rokoko-Seite in Spielen nutzbar | vorsichtshalber **ja** |
+| 13 Bewegungen: Rennen, Schreiten, Schleichen, Springen, Rolle, Hocken, Schieben, Nehmen, Reparieren, Schwimmen, Getroffen, Sterben, Fackelwache | Universal Animation Library (Standard) | Quaternius | CC0 | nein |
+| Neue Kleidung (Leinenhemd, Kittel, Cotte, Kutte, Festgewand, Überkleid, Gambeson, Kettenhemd, Schuppenpanzer, Brigantine, Waffenrock, Hose, Hauben), neue Handgegenstände, übrige Bewegungen | selbst erzeugt (`werkstatt/`) | – | – | nein |
+| Edelkleid, Lederschürze, Strohhut, Fellbesatz, Gürtelseil, alle Werkzeuge und Waffen, neue Frisuren und Bärte, alle Bewegungen | selbst erzeugt (`werkstatt/`) | – | – | nein |
+| Bauernkleid | [Medieval Peasant Female Outfit Free](https://sketchfab.com/3d-models/b4fd5481d71e498aa3fc234e8a2a091f) | Red_Ilya | CC BY 4.0 | **ja** |
+| Bürgerkleid | [Medieval Peasant Female Outfit Free (zweites Modell)](https://sketchfab.com/3d-models/045592cd151a48da8ab025f980c6b709) | Red_Ilya | CC BY 4.0 | **ja** |
+| Schnürkleid | [Cresent Witch Clothes](https://sketchfab.com/3d-models/e1f29aeec68443488534a3e2435b2e78) | RBG_illustrations | CC BY 4.0 | **ja** |
+| Wikingerkleid | [Viking Outfit](https://sketchfab.com/3d-models/fc334ab5dd78429e87a2ffa3f7b22d50) | A9908244 | CC BY 4.0 | **ja** |
+| Kleid der Ritterdame | [Female Noble Knight Armor](https://sketchfab.com/3d-models/5b40c2e4b40d48378d595268d2db69bb) | Meast | CC BY 4.0 | **ja** |
+| Prunkharnisch | [Free -Male Armour - Game Ready](https://sketchfab.com/3d-models/c055381685e547b8a0c5f1b3f0e3dde9) | Kaan Tezcan | CC BY 4.0 | **ja** |
+| Ledermantel | [free knight armor 2k](https://sketchfab.com/3d-models/8009434a1776469ea8cb3225c2d63dfb) | DEYMAR | CC BY 4.0 | **ja** |
+| Brustplatte, Halsberge, Schulterplatten, Armzeug, Panzerhandschuhe, Beinzeug, Visierhelm | [Medieval Knight Armor (Low-poly / Rigged)](https://sketchfab.com/3d-models/428913948904425e8daec81eea9aa287) | INKXO | CC BY 4.0 | **ja** |
+| Gürteltasche | [Medieval Leather Waist Bag Free](https://sketchfab.com/3d-models/e7b0a876c8f64ca59d76aa7190183b53) | Red_Ilya | CC BY 4.0 | **ja** |
+| Doppeltasche, Öllampe | [Medieval holster Belt](https://sketchfab.com/3d-models/6bea228b2395450e9322a8223d9692c6) | Blue Spirit | CC BY 4.0 | **ja** |
+| Langschild | [Wooden Kite shield](https://sketchfab.com/3d-models/8d9b71fa4df140e39bc8b401b8d883ba) | ddeal | CC BY 4.0 | **ja** |
+| Halbschuhe | Medieval peasant outfit, siehe oben | Red_Ilya | CC BY 4.0 | **ja** |
+| Filzhut, Barett, Krone, Stoffmuster, Gürtel, Riemen und alle übrigen Taschen und Gürtelstücke (auch Handbeil, Köcher, Rucksack) | selbst erzeugt (`werkstatt/`) | – | – | nein |
+
+Zum Vereinfachen: meshoptimizer (Arseny Kapoulkine, MIT). Einige Arbeiten (Schnitzen, Angeln, Pflügen, Kneten, Hacken, Pflücken, Rechen, Rudern, Tragen, Klettern) sind eigene Bewegungen aus dem Dorfbaumeister, auf die neuen Figuren übertragen. Rohdaten von Rokoko sind nicht enthalten.
 
 ## Oberflächen (CC0)
 | Datei | Quelle | Adresse |
